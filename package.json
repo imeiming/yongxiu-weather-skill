@@ -1,0 +1,27 @@
+{
+  "name": "yongxiu-weather",
+  "version": "1.0.0",
+  "description": "Daily Yongxiu weather forecast with detailed morning/afternoon/evening temperatures and clothing suggestions",
+  "main": "scripts/get_weather.py",
+  "scripts": {
+    "test": "python3 scripts/get_weather.py",
+    "weather": "bash scripts/yongxiu_weather_report.sh"
+  },
+  "keywords": [
+    "weather",
+    "yongxiu",
+    "forecast",
+    "openclaw",
+    "skill"
+  ],
+  "author": "Clawdbot",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/imeiming/yongxiu-weather-skill.git"
+  },
+  "dependencies": {},
+  "bin": {
+    "yongxiu-weather": "scripts/yongxiu_weather_report.sh"
+  }
+}
